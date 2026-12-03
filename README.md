@@ -27,3 +27,9 @@ More courses will be added as they are collected.
 ## Finding a solution
 
 Files keep their original names (for example `ps20to32.cpp`), and a few files hold more than one problem. Use the table in [`course-8/README.md`](course-8/README.md) to see which file solves which problem, and which problems are still missing or partial.
+
+## Projects
+
+| Project | Description |
+|---|---|
+| [`clients-bank-system`](projects/clients-bank-system/) | Console bank management program in C++ with user login and per-user client lists |
