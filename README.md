@@ -1,4 +1,4 @@
-# ps-cpp
+# cpp-practice
 
 C++ problem-solving practice, organized by course and topic.
 
