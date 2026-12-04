@@ -33,3 +33,22 @@ Files keep their original names (for example `ps20to32.cpp`), and a few files ho
 | Project | Description |
 |---|---|
 | [`clients-bank-system`](projects/clients-bank-system/) | Console bank management program in C++ with user login and per-user client lists |
+| [`atm`](projects/atm.cpp) | ATM simulator with password login (3 attempts), balance, deposit and withdraw |
+| [`tic_tac_toe`](projects/tic_tac_toe.cpp) | Two-player console Tic Tac Toe with input validation and win/draw detection |
+| [`pomodoro_timer`](projects/pomodoro_timer.cpp) | Console countdown timer in minutes |
+| [`clock`](projects/clock.cpp) | Console 12-hour digital clock starting from a time you enter |
+| [`login`](projects/login.cpp) | Simple login program with age limit and password length check |
+
+## Problems
+
+Small standalone exercises.
+
+| Problem | Description |
+|---|---|
+| [`array_range`](problems/array_range.cpp) | Print the elements of an array between two positions |
+| [`bubble_sort`](problems/bubble_sort.cpp) | Sort an array using bubble sort |
+| [`count_vowels`](problems/count_vowels.cpp) | Count the vowels in a text |
+| [`discount`](problems/discount.cpp) | Calculate the price after a percentage discount |
+| [`even_or_odd`](problems/even_or_odd.cpp) | Check whether a number is even or odd |
+| [`primes`](problems/primes.cpp) | Print all prime numbers up to a given number |
+| [`teams_count`](problems/teams_count.cpp) | Find the minimum and maximum number of teams for a given number of students and team sizes |
