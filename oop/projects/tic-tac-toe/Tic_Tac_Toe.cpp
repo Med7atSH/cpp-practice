@@ -1,5 +1,8 @@
 #include <iostream>
 #include <string>
+#include <limits>
+#include <ctime>
+#include <cstdlib>
 using namespace std;
 class clsBoard
 {
@@ -7,10 +10,9 @@ private:
     char _board[3][3];
     bool sameLine(int r1, int c1, int r2, int c2, int r3, int c3)
     {
-        return (_board[r1][c1] != ' ')
-            && _board[r1][c1] == _board[r2][c2]
-            && _board[r1][c1] == _board[r3][c3];
+        return (_board[r1][c1] != ' ') && _board[r1][c1] == _board[r2][c2] && _board[r1][c1] == _board[r3][c3];
     }
+
 public:
     clsBoard()
     {
@@ -41,14 +43,18 @@ public:
     }
     bool PlaceMark(int pos, char symbol)
     {
-        int row=(pos - 1) / 3;
-        int col=(pos - 1) % 3;
-        if (_board[row][col]==' ')
+        if (pos < 1 || pos > 9)
         {
-            _board[row][col]=symbol;
+            return false;
+        }
+
+        int row = (pos - 1) / 3;
+        int col = (pos - 1) % 3;
+        if (_board[row][col] == ' ')
+        {
+            _board[row][col] = symbol;
             return true;
         }
-        cout<<"\n this is the board pos :"<<_board[row][col]<<":"<<endl;
         return false;
     }
     bool isFull()
@@ -57,7 +63,7 @@ public:
         {
             for (int j = 0; j < 3; j++)
             {
-                if(_board[i][j] == ' ')
+                if (_board[i][j] == ' ')
                     return false;
             }
         }
@@ -91,55 +97,136 @@ public:
         _name = name;
         _symbol = symbol;
     }
-    string GetName()    {return _name;}
-    char GetSymbol()    {return _symbol;}
+    virtual ~clsPlayer() {}
+    string GetName() { return _name; }
+    char GetSymbol() { return _symbol; }
+    virtual int ChooseMove(clsBoard &board) = 0;
+};
+class clsHumanPlayer : public clsPlayer
+{
+private:
+public:
+    clsHumanPlayer(string name, char symbol) : clsPlayer(name, symbol)
+    {
+    }
+    int ChooseMove(clsBoard &board) override
+    {
+        cout << GetName() << endl;
+        int pos;
+        cout << "\nEnter the position to mark:";
+        while (!(cin >> pos))
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "\nInvalid position , pls try again: ";
+        }
+        return pos;
+    }
+};
+class clsComputerPlayer : public clsPlayer
+{
+
+public:
+    clsComputerPlayer(string name, char symbol) : clsPlayer(name, symbol)
+    {
+    }
+    int ChooseMove(clsBoard &board) override
+    {
+        int pos;
+        pos = rand() % 9 + 1;
+        return pos;
+    }
 };
 class clsGame
 {
 private:
-    clsPlayer _p1, _p2;
     clsBoard _board;
-    bool isP1Turn=true;
-public:
-    clsGame(clsPlayer p1, clsPlayer p2) : _p1(p1), _p2(p2){}
-    int AskMove()
+    bool isP1Turn = true;
+    int _mode;
+    clsPlayer *_p1, *_p2;
+
+    string _lastMove = "";
+
+    void ClearBoard()
     {
+        system("cls");
         _board.display();
-        clsPlayer Player =(isP1Turn)? _p1:_p2;
-        cout<<Player.GetName()<<endl;
-        cout<<Player.GetSymbol()<<endl;
-        cout<<"\nEnter The Postion To Mark : ";
-        int pos;cin>>pos; 
-        while (!_board.PlaceMark(pos,Player.GetSymbol()))
-        {
-            cout<<"\npls try agian this place already taken";
-            cin>>pos; 
-        }
-        isP1Turn?isP1Turn=false:isP1Turn=true;
+        cout << _lastMove << endl;
     }
+
+public:
+    clsGame()
+    {
+        _mode = chooseMode();
+        _p1 = new clsHumanPlayer("Player 1", 'X');
+        if (_mode == 1)
+        {
+            _p2 = new clsHumanPlayer("Player 2", 'O');
+        }
+        else
+        {
+            _p2 = new clsComputerPlayer("Computer", 'O');
+        }
+    }
+    ~clsGame()
+    {
+        delete _p1;
+        delete _p2;
+    }
+    int chooseMode()
+    {
+        cout << "choose game mode pls" << endl;
+        cout << "Human             :1" << endl;
+        cout << "Computer          :2" << endl;
+        int mode;
+        while (!(cin >> mode) || (mode != 1 && mode != 2))
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "\nInvalid position , pls enter 1 or 2 : ";
+        }
+        return mode;
+    }
+
+    void AskMove()
+    {
+        clsPlayer *Player = (isP1Turn) ? _p1 : _p2;
+        int pos = Player->ChooseMove(_board);
+        while (!_board.PlaceMark(pos, Player->GetSymbol()))
+        {
+            if (Player->GetName() != "Computer")
+                cout << "\nInvalid position or already taken, try again.\n";
+            pos = Player->ChooseMove(_board);
+        }
+        _lastMove = Player->GetName() + " played at " + to_string(pos);
+        isP1Turn ? isP1Turn = false : isP1Turn = true;
+    }
+
     void Play()
     {
+
         while (!_board.isFull())
         {
+            ClearBoard();
+            AskMove();
             char winner = _board.CheckWinner();
-            if (winner!=' ')
+            if (winner != ' ')
             {
-                cout<<"EndGame \nWinner is :"<<winner<<endl;
-                _board.display();
+                ClearBoard();
+                clsPlayer *w = (_p1->GetSymbol() == winner) ? _p1 : _p2;
+                cout << "\n"
+                     << w->GetName() << " (" << winner << ") wins!" << endl;
                 return;
             }
-            AskMove();
-            _board.display();
         }
-        cout<<"EndGame \nDraw :"<<endl;
+        ClearBoard();
+        cout << "EndGame \nDraw" << endl;
     }
 };
 
 int main()
 {
-
-    clsPlayer player_X("Player 1", 'X');
-    clsPlayer player_O("Player 2", 'O');
-    clsGame Game(player_X, player_O);
-    Game.Play();
+    srand(time(0));
+    clsGame game;
+    game.Play();
 }
