@@ -9,22 +9,22 @@
 
 ## Foundations
 
-- [[01_What_is_OOP_and_Why|What is OOP and Why]]
-- [[02_Classes_and_Objects|Classes and Objects]]
-- [[03_Properties_Setters_and_Getters|Properties (Set , Get)]]
-- [[04_Object_Lifecycle_and_Static_Members|Object Lifecycle & Static Members]]
+- [What is OOP and Why](01_What_is_OOP_and_Why.md)
+- [Classes and Objects](02_Classes_and_Objects.md)
+- [Properties (Set , Get)](03_Properties_Setters_and_Getters.md)
+- [Object Lifecycle & Static Members](04_Object_Lifecycle_and_Static_Members.md)
 
 ## The Four Principles of OOP
 
-- [[05_Encapsulation_and_Abstraction|Encapsulation and Abstraction]]
-- [[06_Inheritance|Inheritance]]
-- [[07_Polymorphism_and_Interfaces|Polymorphism & interfaces]]
+- [Encapsulation and Abstraction](05_Encapsulation_and_Abstraction.md)
+- [Inheritance](06_Inheritance.md)
+- [Polymorphism & interfaces](07_Polymorphism_and_Interfaces.md)
 
 ## Advanced and Extra Topics
 
-- [[08_Friends_Nested_Classes_this_and_Headers|Advanced Class Features and Memory Management]]
-- [[09_Objects_with_Functions_Vectors_and_Arrays|Extra Topics Object with functions vectors and Arrays]]
+- [Advanced Class Features and Memory Management](08_Friends_Nested_Classes_this_and_Headers.md)
+- [Extra Topics Object with functions vectors and Arrays](09_Objects_with_Functions_Vectors_and_Arrays.md)
 
 ## Projects
 
-- [[Capstone Projects ]]
+- [Capstone Projects](../projects/)

@@ -51,7 +51,7 @@ public:
 }
 ```
 
-[[Project_3_Student_Inherits_Person|Project_3 Student inherit Person]]
+[Project_3 Student inherit Person](Project_3_Student_Inherits_Person.md)
 
 ### Function Overriding
 

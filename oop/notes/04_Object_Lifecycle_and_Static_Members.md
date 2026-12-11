@@ -151,6 +151,6 @@ Build a complete `clsPerson` class containing:
 
 > *Note: Don't worry, your understanding will get better through the two projects*
 
-[[Project_1_Person_Class|Project_1 Person]]
+[Project_1 Person](Project_1_Person_Class.md)
 
-[[Project_2_Employee_Class|Project_2 Employee]]
+[Project_2 Employee](Project_2_Employee_Class.md)

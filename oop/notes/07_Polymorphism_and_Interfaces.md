@@ -294,4 +294,4 @@ int main()
 }
 ```
 
-[[Project_4_Person_Polymorphism|Project_4 Person_Polymorphism]]
+[Project_4 Person_Polymorphism](Project_4_Person_Polymorphism.md)

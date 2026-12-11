@@ -41,4 +41,4 @@ Result After Clear 0 is: 0
 
 > *Note: Don't worry, you will understand exactly what the difference between the 2 concepts is through the project*
 
-[[Project_Calculator|Project Solution]]
+[Project Solution](Project_Calculator.md)
