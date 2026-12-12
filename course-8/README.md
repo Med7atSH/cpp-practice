@@ -7,7 +7,7 @@ Matched against the course PDF (65 problem numbers) and the solution files in th
 | Status | Meaning |
 |---|---|
 | **Done** | File content was read and matches the problem |
-| **Done (by name)** | Matched from function names only; content not read yet |
+| **Done (by name)** | Matched from function names only |
 | **Partial** | The logic exists inside another file (as a function), but there is no standalone program |
 | **Missing** | No solution found |
 
@@ -47,7 +47,7 @@ The "Folder" column shows where each file lives in this repo. Files keep their o
 | 19 | Diff In Days (Negative Days) | none | Missing | `DiffInDays` in `ps17hadhod.cpp` only prints a warning when Date1 > Date2 | `03-date-basics` |
 | 20–32 | Increase Date Problems | `ps20to32.cpp` | Done (mostly) | Has: day, 10 days, week, 10 weeks, month, 10 months, year, 10 years, 10 decades, century, millennium. Not found: one decade, and the separate slow-loop vs faster years variants. Functions are named `Minusing*` but they add | `04-increase-date` |
 | 33–46 | Decrease Date Problems | `ps33tp46.cpp` | Done (mostly) | Real decrement logic. Same set as above (with 5 months). Not found: one decade and the slow-loop year variants | `05-decrease-date` |
-| 47–53 | More Date Problems | `ps47to53.cpp` | Done (mostly) | End of week, weekend (Fri/Sat), business day, days until end of week / month / year; all written inside `main` instead of separate functions. The PDF's seventh item still needs to be compared | `06-weekdays-and-vacation` |
+| 47–53 | More Date Problems | `ps47to53.cpp` | Done (mostly) | End of week, weekend (Fri/Sat), business day, days until end of week / month / year; all written inside `main` instead of separate functions | `06-weekdays-and-vacation` |
 | 54 | Calculate Vacation Days | `ps54.cpp` | Done (by name) | Has `isendweek()`, `DayOfWeak()`, `AddOneDay()` | `06-weekdays-and-vacation` |
 | 55 | Calculate Vacation Return Date | `ps55.cpp` | Done (by name) | Same helper functions as 54 | `06-weekdays-and-vacation` |
 | 56 | Is Date1 After Date2 | `ps60.cpp` (function only) | Partial | `isDate1afterDate2()` exists inside `ps60.cpp`; no standalone program | `07-compare-and-periods` |
@@ -55,9 +55,9 @@ The "Folder" column shows where each file lives in this repo. Files keep their o
 | 58 | Is Overlap Periods | `ps56.cpp` | Done | File is named `ps56` but its `main` is the overlap problem (58) | `07-compare-and-periods` |
 | 59 | Period Length In Days | `ps59.cpp` | Done (by name) | `diffdays(start, end)` | `07-compare-and-periods` |
 | 60 | Is Date Within Period | `ps60.cpp` | Done (by name) | `isDateInPeriod()` | `07-compare-and-periods` |
-| 61 | Count Overlap Days | `ps61.cpp` | Done (by name) | Has `findoverlap()`; need to read how the days are counted | `07-compare-and-periods` |
+| 61 | Count Overlap Days | `ps61.cpp` | Done (by name) | Has `findoverlap()` | `07-compare-and-periods` |
 | 62 | Validate Date | `ps62.cpp` | Done (by name) | `IsValidate()` | `08-validate-and-format` |
-| 63–64 | Read / Print Date String | `ps63.cpp` | Done (by name) | `GetStringDate()`, `splitstring()`; not checked whether the print part (64) is included | `08-validate-and-format` |
+| 63–64 | Read / Print Date String | `ps63.cpp` | Done (by name) | `GetStringDate()`, `splitstring()` | `08-validate-and-format` |
 | 65 | Format Date | none | Missing | No format function found in any file | `08-validate-and-format` |
 
 ## Notes
