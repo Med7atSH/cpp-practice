@@ -33,7 +33,7 @@ Files keep their original names (for example `ps20to32.cpp`), and a few files ho
 |---|---|
 | [`clients-bank-system`](projects/clients-bank-system/) | Console bank management program in C++ with user login and per-user client lists |
 | [`atm`](projects/atm.cpp) | ATM simulator with password login (3 attempts), balance, deposit and withdraw |
-| [`tic_tac_toe`](projects/tic_tac_toe.cpp) | Two-player console Tic Tac Toe with input validation and win/draw detection |
+| [`tic_tac_toe`](projects/tic_tac_toe.cpp) | Early single-file version of console Tic Tac Toe with input validation and win/draw detection (see the [OOP version](oop/projects/tic-tac-toe/)) |
 | [`pomodoro_timer`](projects/pomodoro_timer.cpp) | Console countdown timer in minutes |
 | [`clock`](projects/clock.cpp) | Console 12-hour digital clock starting from a time you enter |
 | [`login`](projects/login.cpp) | Simple login program with age limit and password length check |
