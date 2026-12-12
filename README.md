@@ -1,16 +1,15 @@
 # cpp-practice
 
-C++ problem-solving practice, organized by course and topic.
+My C++ practice: problem solving, OOP, projects, and notes.
 
-## Courses
+| Section | What's inside |
+|---|---|
+| [Algorithms – Level 4](course-8/) | Problem-solving solutions organized by topic (dates, calendars, recursion, ...) |
+| [OOP](oop/) | OOP notes and projects |
+| [Small exercises](problems/) | Standalone practice problems |
+| [Projects](projects/) | Console projects |
 
-| Course | Topic | Folder |
-|---|---|---|
-| 8 | Algorithms – Level 4 | [`course-8`](course-8/) |
-
-More courses will be added as they are collected.
-
-## Course 8 layout
+## Algorithms – Level 4 layout
 
 | Folder | Problems | Topic |
 |---|---|---|
