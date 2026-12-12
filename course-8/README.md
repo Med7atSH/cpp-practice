@@ -60,7 +60,7 @@ The "Folder" column shows where each file lives in this repo. Files keep their o
 | 63–64 | Read / Print Date String | `ps63.cpp` | Done (by name) | `GetStringDate()`, `splitstring()`; not checked whether the print part (64) is included | `08-validate-and-format` |
 | 65 | Format Date | none | Missing | No format function found in any file | `08-validate-and-format` |
 
-## Open items for the cleanup stage
+## Notes
 
 - Some file names are misleading (`ps13to15.cpp` holds only 13 and 14, `ps56.cpp` holds 58, `ps17hadhod.cpp` holds 18). They keep their original names; this table is the reference.
 - `Minusing*` functions in `ps20to32.cpp` add instead of subtract, and several return `stDate` without a `return`.
