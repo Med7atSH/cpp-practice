@@ -60,12 +60,6 @@ The "Folder" column shows where each file lives in this repo. Files keep their o
 | 63–64 | Read / Print Date String | `ps63.cpp` | Done (by name) | `GetStringDate()`, `splitstring()`; not checked whether the print part (64) is included | `08-validate-and-format` |
 | 65 | Format Date | none | Missing | No format function found in any file | `08-validate-and-format` |
 
-## Files that are not Course 8 problems
-
-| File | What it is |
-|---|---|
-| `UsersClientsBank.cpp` | Users / clients bank management project (770 lines); belongs in its own folder |
-
 ## Open items for the cleanup stage
 
 - Some file names are misleading (`ps13to15.cpp` holds only 13 and 14, `ps56.cpp` holds 58, `ps17hadhod.cpp` holds 18). They keep their original names; this table is the reference.
