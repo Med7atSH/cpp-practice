@@ -64,4 +64,3 @@ The "Folder" column shows where each file lives in this repo. Files keep their o
 
 - Some file names are misleading (`ps13to15.cpp` holds only 13 and 14, `ps56.cpp` holds 58, `ps17hadhod.cpp` holds 18). They keep their original names; this table is the reference.
 - `Minusing*` functions in `ps20to32.cpp` add instead of subtract, and several return `stDate` without a `return`.
-- Read the 14 "by name" files to confirm each one.
